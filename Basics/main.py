@@ -11,7 +11,7 @@ agent=Agent(
 )
 
 async def main():
-    result=await agent.run_async("What is the most used programming language?")
+    result=await agent.run("What is the most used programming language?")
     print(result.output)
 
 asyncio.run(main())
